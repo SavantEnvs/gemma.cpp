@@ -1,0 +1,11 @@
+project: savantenvs/gemma.cpp
+target: fuzz_model_config
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_model_config/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_model_config
+    libfuzzer: true
+    timeout: 10
